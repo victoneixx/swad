@@ -43,6 +43,7 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_slime_blue","path":"objects/obj_slime_blue/obj_slime_blue.yy",},},
     {"id":{"name":"obj_slime_bullet","path":"objects/obj_slime_bullet/obj_slime_bullet.yy",},},
+    {"id":{"name":"obj_slime_death","path":"objects/obj_slime_death/obj_slime_death.yy",},},
     {"id":{"name":"obj_slime_father","path":"objects/obj_slime_father/obj_slime_father.yy",},},
     {"id":{"name":"obj_slime_green","path":"objects/obj_slime_green/obj_slime_green.yy",},},
     {"id":{"name":"obj_slime_item","path":"objects/obj_slime_item/obj_slime_item.yy",},},

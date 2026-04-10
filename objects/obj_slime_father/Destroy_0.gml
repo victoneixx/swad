@@ -1,1 +1,0 @@
-instance_create_layer(x, y - 8, layer, obj_slime_item);

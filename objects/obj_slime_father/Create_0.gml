@@ -3,6 +3,7 @@ velh = 0;
 velv = 0;
 gravi = 0.3;
 outside = false;
+death = false;
 
 movement_slime = function(){
     
