@@ -6,7 +6,7 @@ gravi = 0.3;
 movement_player = function(){
     var _right    = keyboard_check(ord("D"));
     var _left     = keyboard_check(ord("A"));
-    var _up       = keyboard_check(ord("W"));
+    var _up       = keyboard_check_pressed(ord("W"));
     var _down     = keyboard_check(ord("S"));
     
     velh = (_right - _left)*vel;

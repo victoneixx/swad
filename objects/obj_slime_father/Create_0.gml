@@ -2,6 +2,7 @@ vel = choose(-1, 1);
 velh = 0;
 velv = 0;
 gravi = 0.3;
+outside = false;
 
 movement_slime = function(){
     
@@ -12,7 +13,7 @@ movement_slime = function(){
         vel *= -1;
     }
     
-    if(place_meeting(x + velh, y, obj_slime_green)){
+    if(place_meeting(x + velh, y, obj_slime_father)){
         vel *= -1;
     }
     
@@ -23,8 +24,8 @@ movement_slime = function(){
         velh = 0;
     }
     
-    if(place_meeting(x + velh, y, obj_slime_green)){
-        while(!place_meeting(x + sign(velh), y, obj_slime_green)) {
+    if(place_meeting(x + velh, y, obj_slime_father)){
+        while(!place_meeting(x + sign(velh), y, obj_slime_father)) {
         	x += sign(velh);
         }
         velh = 0;
@@ -39,8 +40,8 @@ movement_slime = function(){
         velv = 0;
     }
     
-    if(place_meeting(x, y + velv, obj_slime_green)){
-        while(!place_meeting(x, y + sign(velv), obj_collision)) {
+    if(place_meeting(x, y + velv, obj_slime_father)){
+        while(!place_meeting(x, y + sign(velv), obj_slime_father)) {
         	y += sign(velv);
         }
         velv = 0;
