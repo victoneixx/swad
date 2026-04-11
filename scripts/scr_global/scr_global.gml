@@ -3,6 +3,8 @@ global.is_death = false;
 global.coins = 0;
 global.timer = 0;
 global.ammo = 0;
+global.ckp_x = 0;
+global.ckp_y = 0;
 health = 3;
 
 
