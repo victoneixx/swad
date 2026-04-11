@@ -12,3 +12,6 @@ if(global.coins >= 99){
     health++;
 }
 
+if((!global.can_start || !global.is_death) && alarm[0] < 0){
+    alarm[0] = 60;
+}

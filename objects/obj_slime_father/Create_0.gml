@@ -6,7 +6,8 @@ outside = false;
 death = false;
 
 movement_slime = function(){
-    
+   
+    if(global.can_start) exit; 
     velh = vel;
     velv += gravi;
     

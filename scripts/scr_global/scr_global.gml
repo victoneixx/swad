@@ -1,5 +1,6 @@
 global.my_font = "!#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_ abcdefghijklmnopqrstuvwxyz{|}~";
 global.is_death = false;
+global.can_start = true;
 global.coins = 0;
 global.timer = 0;
 global.ammo = 0;
@@ -14,4 +15,5 @@ function death_player(){
     global.is_death = true;
     gravity = 0.3;
     vspeed -= 6;
+    health--;
 }

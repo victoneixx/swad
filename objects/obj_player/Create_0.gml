@@ -12,10 +12,11 @@ movement_player = function(){
     var _up       = keyboard_check_pressed(ord("W"));
     var _down     = keyboard_check(ord("S"));
     
+    
     velh = (_right - _left)*vel;
     velv += gravi;
     
-    if(global.is_death) exit;
+    if(global.is_death || global.can_start) exit;
     if(place_meeting(x + velh, y, obj_collision)){
         while(!place_meeting(x + sign(velh), y, obj_collision)) {
         	x += sign(velh);
@@ -57,7 +58,4 @@ shooter = function (){
         global.ammo--;
         del = 30;
     }
-    show_debug_message(del);
-    
 }
-
