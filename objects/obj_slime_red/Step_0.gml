@@ -2,5 +2,7 @@
 event_inherited();
 
 if(place_meeting(x, y, obj_player)){
-    game_restart();
+    with (obj_player) {
+        	death_player();
+    }
 }

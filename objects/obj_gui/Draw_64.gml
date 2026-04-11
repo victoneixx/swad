@@ -6,14 +6,23 @@ draw_set_valign(0);
 
 var _scl = 1.2;
 
-draw_text_ext_transformed(2, 2, "MARCOS 03", 0, 9999, _scl, _scl, 0);
-draw_text_ext_transformed(2, 16, "000000000", 0, 9999, _scl, _scl, 0);
+var _score_txt = string_format(score, 6, 0);
+var _score = string_replace_all(_score_txt, " ", "0");
+
+var _health_txt = string_format(health, 2, 0);
+var _health = string_replace_all(_health_txt, " ", "0");
+
+draw_text_ext_transformed(2, 2, "MARCOS", 0, 9999, _scl, _scl, 0);
+draw_text_ext_transformed(2, 16, _score, 0, 9999, _scl, _scl, 0);
 
 draw_set_halign(1);
 draw_set_valign(0);
 
+var _coin_txt = string_format(global.coins, 2, 0);
+var _coin = string_replace_all(_coin_txt, " ", "0");
+
 draw_text_ext_transformed(gui_h/2-38, 2, "COIN", 0, 9999, _scl, _scl, 0);
-draw_text_ext_transformed(gui_h/2-38, 16, "99", 0, 9999, _scl, _scl, 0);
+draw_text_ext_transformed(gui_h/2-38, 16, _coin, 0, 9999, _scl, _scl, 0);
 
 draw_text_ext_transformed(gui_h/2+38, 2, "LEVEL", 0, 9999, _scl, _scl, 0);
 draw_text_ext_transformed(gui_h/2+38, 16, "1-1", 0, 9999, _scl, _scl, 0);
@@ -21,8 +30,11 @@ draw_text_ext_transformed(gui_h/2+38, 16, "1-1", 0, 9999, _scl, _scl, 0);
 draw_set_halign(2);
 draw_set_valign(0);
 
-draw_text_ext_transformed(gui_h-2, 2, "TIMER", 0, 9999, _scl, _scl, 0);
-draw_text_ext_transformed(gui_h-2, 16, "400", 0, 9999, _scl, _scl, 0);
+var _ammo_txt = string_format(global.ammo, 3, 0);
+var _ammo = string_replace_all(_ammo_txt, " ", "0");
+
+draw_text_ext_transformed(gui_h-2, 2, "AMMO", 0, 9999, _scl, _scl, 0);
+draw_text_ext_transformed(gui_h-2, 16, _ammo, 0, 9999, _scl, _scl, 0);
 
 draw_set_halign(0);
 draw_set_valign(0);

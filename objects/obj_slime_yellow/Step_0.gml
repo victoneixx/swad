@@ -8,7 +8,9 @@ if(place_meeting(x, y+1, obj_player)){
         _player.velv = 0;
         _player.velv -= 8;
     } else {
-    	game_restart();
+    	with (obj_player) {
+        	death_player();
+        }
     }
     
 }

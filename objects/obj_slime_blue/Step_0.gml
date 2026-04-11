@@ -4,7 +4,7 @@ event_inherited();
 if(place_meeting(x, y+4, obj_player)){
     var _player = instance_place(x, y+4, obj_player);
     
-    if(_player.velv > 0){
+    if(_player.velv > 0 && !global.is_death){
         def--;
         _player.velv = 0;
         _player.velv -= 6;
@@ -12,7 +12,9 @@ if(place_meeting(x, y+4, obj_player)){
             instance_destroy();
         }
     } else {
-    	game_restart();
+    	with (obj_player) {
+        	death_player();
+        }
     }
     
 }

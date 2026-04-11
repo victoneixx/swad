@@ -3,7 +3,8 @@ velh = 0;
 velv = 0;
 gravi = 0.3;
 direc = 0;
-del = 30;
+del = 0;
+
 
 movement_player = function(){
     var _right    = keyboard_check(ord("D"));
@@ -14,6 +15,7 @@ movement_player = function(){
     velh = (_right - _left)*vel;
     velv += gravi;
     
+    if(global.is_death) exit;
     if(place_meeting(x + velh, y, obj_collision)){
         while(!place_meeting(x + sign(velh), y, obj_collision)) {
         	x += sign(velh);
@@ -48,10 +50,11 @@ shooter = function (){
     }
     
     if(del > 0) del--;
-    if(keyboard_check_pressed(vk_space) && del <= 0){
-        var _bullet = instance_create_layer(x, y - 12, layer, obj_slime_bullet);
+    if(keyboard_check_pressed(vk_space) && del <= 0 && global.ammo > 0){
+        var _bullet = instance_create_layer(x, y - 16, layer, obj_slime_bullet);
         _bullet.speed = 4;
         _bullet.direction = 90*direc;
+        global.ammo--;
         del = 30;
     }
     show_debug_message(del);
